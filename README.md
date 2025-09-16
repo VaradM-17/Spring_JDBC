@@ -28,9 +28,10 @@ A Spring JDBC project demonstrating CRUD operations, DAO layer implementation, a
 ```
 src/main/java
  └── com.jdbc.springjdbc
+      ├── entity       # Entity classes
       ├── dao          # DAO Interfaces
       ├── dao.impl     # DAO Implementations
-      ├── entity       # Entity classes
+      ├── controller   # Controller classes
       └── SpringJdbcApplication.java  # Main entry point
 ```
 
