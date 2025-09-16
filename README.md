@@ -5,6 +5,7 @@ A Spring JDBC project demonstrating CRUD operations, DAO layer implementation, a
 ---
 
 ## 🚀 Features
+
 - CRUD operations (Create, Read, Update, Delete)
 - DAO layer with `JdbcTemplate`
 - Entity mapping using `BeanPropertyRowMapper`
@@ -14,6 +15,7 @@ A Spring JDBC project demonstrating CRUD operations, DAO layer implementation, a
 ---
 
 ## 🛠️ Tech Stack
+
 - **Java**
 - **Spring JDBC**
 - **MySQL Database**
@@ -22,10 +24,10 @@ A Spring JDBC project demonstrating CRUD operations, DAO layer implementation, a
 ---
 
 ## 📂 Project Structure
+
 ```
 src/main/java
  └── com.jdbc.springjdbc
-      ├── config       # Configuration classes
       ├── dao          # DAO Interfaces
       ├── dao.impl     # DAO Implementations
       ├── entity       # Entity classes
@@ -35,13 +37,16 @@ src/main/java
 ---
 
 ## ⚙️ Setup & Run
+
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/VaradM-17/Spring_JDBC.git
    cd Spring_JDBC
    ```
 
 2. Configure your **MySQL database** in `application.properties`:
+
    ```properties
    spring.datasource.url=jdbc:mysql://localhost:3306/your_db_name
    spring.datasource.username=your_username
@@ -57,10 +62,10 @@ src/main/java
 ---
 
 ## 📌 Example Queries
+
 - Insert Employee
 - Fetch Employee by ID
 - Update Employee
 - Delete Employee
 
 ---
-
